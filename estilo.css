@@ -1,0 +1,143 @@
+/* CONFIGURAÇÕES GERAIS */
+
+body {
+    background-color: #121212;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* TÍTULOS */
+
+h1, h2, h3 {
+    color: #FFD700;
+    margin-bottom: 15px;
+}
+
+/* CABEÇALHO */
+
+header {
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav a {
+    color: #FFD700;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* CARTÕES */
+
+.cartao {
+    background-color: #1E1E1E;
+    border: 2px solid #FFFFFF;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+/* IMAGENS DOS FILMES */
+
+.filmes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.filmes img {
+    width: 150px;
+    height: 220px;
+    object-fit: cover;
+    border: 2px solid #FFD700;
+    border-radius: 10px;
+}
+
+/* TEXTO DOS FILMES */
+
+.cartao p {
+    text-align: center;
+}
+
+/* LINHA */
+
+hr {
+    border: 1px solid #FFD700;
+}
+
+/* FORMULÁRIO */
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    background-color: #FFFFFF;
+    color: #000000;
+    font-size: 18px;
+    padding: 8px;
+    border: 2px solid #FFD700;
+    margin-bottom: 15px;
+    max-width: 380px;
+}
+
+/* GRUPOS DE OPÇÕES */
+
+fieldset {
+    border: 2px solid #FFD700;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+legend {
+    color: #FFD700;
+    font-weight: bold;
+}
+
+input[type="radio"] {
+    width: auto;
+}
+
+/* BOTÃO */
+
+button {
+    background-color: #FFD700;
+    color: #000000;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+    width: fit-content;
+}
+
+/* FOCO DO TECLADO */
+
+a:focus,
+input:focus,
+button:focus {
+    outline: 4px solid #00FFFF;
+    outline-offset: 3px;
+}
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
